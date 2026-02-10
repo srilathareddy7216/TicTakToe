@@ -1,7 +1,7 @@
 # Tic Tak Toe Game in C
 
 ## Description
-This project is a simple console-based Tic Tac Toe game written in C. It allows two players to play the game by taking turns and determines the winner or a draw.
+This project is a simple console-based Tic Tak Toe game written in C. It allows two players to play the game by taking turns and determines the winner or a draw.
 
 ## Features
 - Two player game
